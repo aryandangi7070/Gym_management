@@ -1,0 +1,24 @@
+/* ==========================================
+   GLOBAL RESET & BASE STYLES
+   This file ensures the website looks exactly 
+   the same across all browsers by resetting 
+   default margins and paddings.
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures padding doesn't affect total width */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4; /* Light gray background for the whole app */
+    color: #333; /* Dark gray text for better readability than pure black */
+    overflow-x: hidden; /* Prevents horizontal scrolling bugs */
+}
+
+/* The main container injected by React */
+#root {
+    min-height: 100vh;
+}
